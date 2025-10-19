@@ -7,7 +7,7 @@ I’m passionate about building scalable, efficient, and user-friendly applicati
 ---
 
 ## 🚀 What I Do  
- 🔹 Backend development with **Ruby on Rails**, **Node.js**, and **Java**  
+ 🔹 Backend development with **Ruby on Rails**, **Django**, **Spring Boot**, **ASP.NET**, **Node.js**, and **Java**  
  🔹 Frontend development with **React**, **Next.js**, and **React Native**  
  🔹 Database design & management: **PostgreSQL**, **MongoDB**, **MySQL**  
  🔹 Cloud & DevOps: **Docker**, **AWS (Elastic Beanstalk, S3, EC2)**, **GCP Pub/Sub**  
@@ -30,6 +30,9 @@ I’m constantly improving my craft by exploring new frameworks, refining best p
 ## 🛠️ Tech Stack  
 
 ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -43,9 +46,9 @@ I’m constantly improving my craft by exploring new frameworks, refining best p
 
 ## 📫 Connect with Me  
 
-- GitHub: [github.com/sajeelkhan](https://github.com/saj33l)  
-- LinkedIn: [Sajeel Khan](https://www.linkedin.com/in/sajeel-khan-433717246/) <!-- Replace with your real link -->  
-- Email: sajeel.khan01@gmail.com<!-- Add your professional email here -->  
+- GitHub: [github.com/saj33l](https://github.com/saj33l)  
+- LinkedIn: [Sajeel Khan](https://www.linkedin.com/in/sajeel-khan-433717246/)  
+- Email: [sajeel.khan01@gmail.com](mailto:sajeel.khan01@gmail.com)  
 
 ---
 
