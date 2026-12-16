@@ -114,8 +114,9 @@ Currently working as an **AI Engineer at Gigalabs**, exploring intelligent autom
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SAJ33L&show_icons=true&theme=tokyonight&hide_border=true)
-
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SAJ33L&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&count_private=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SAJ33L&layout=compact&theme=tokyonight&hide_border=true)
+
 
 ---
 
